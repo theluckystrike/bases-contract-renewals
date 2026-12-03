@@ -1,0 +1,11 @@
+{
+	"id": "bases-contract-renewals",
+	"name": "Bases Contract Renewals",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Monitor vendor contracts, renewal dates, notice windows, and spend approvals across Bases files.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+	"isDesktopOnly": false
+}
